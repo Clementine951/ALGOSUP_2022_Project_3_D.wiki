@@ -1,8 +1,9 @@
 
-`dotnet add package AudioSynth`
-`dotnet add package Plotly.NET --prerelease`
-`dotnet add package MathNet.Filtering`
-`dotnet add package SFML.Audio`
+- `dotnet add package AudioSynth`
+- `dotnet add package Plotly.NET --prerelease`
+- `dotnet add package MathNet.Filtering`
+- `dotnet add package SFML.Audio`
+
 ```FSHARP
 open synthesizer
 
